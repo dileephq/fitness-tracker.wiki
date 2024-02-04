@@ -1,7 +1,3 @@
-Welcome to the fitness tracker wiki!
-
-Below is the expected scope of this project.
-
 * As a user, I want to be able to add basic information needed to calculate my daily calorie requirement.
 * As a user, I want to be able to see my daily calorie requirement on the Dashboard page.
 * As a user, I want to be able to record and view my calorie intake during the day.
